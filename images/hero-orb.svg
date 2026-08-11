@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+<defs>
+<radialGradient id="orbGrad1" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#00d4ff" stop-opacity="0.4"/>
+<stop offset="60%" stop-color="#7c3aed" stop-opacity="0.2"/>
+<stop offset="100%" stop-color="#0a0a0f" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#00d4ff"/>
+<stop offset="100%" stop-color="#ec4899"/>
+</linearGradient>
+<linearGradient id="ringGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#7c3aed"/>
+<stop offset="100%" stop-color="#00d4ff"/>
+</linearGradient>
+</defs>
+<circle cx="300" cy="300" r="200" fill="url(#orbGrad1)"/>
+<g transform="translate(300 300)">
+<circle cx="0" cy="0" r="180" stroke="url(#ringGrad)" stroke-width="1" fill="none" opacity="0.6"/>
+<circle cx="0" cy="0" r="140" stroke="url(#ringGrad2)" stroke-width="1" fill="none" opacity="0.5" stroke-dasharray="4 8"/>
+<circle cx="0" cy="0" r="100" stroke="url(#ringGrad)" stroke-width="2" fill="none" opacity="0.8"/>
+<circle cx="0" cy="0" r="60" fill="url(#orbGrad1)" opacity="0.8"/>
+<g stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.9">
+<line x1="0" y1="-180" x2="0" y2="-200"/>
+<line x1="0" y1="180" x2="0" y2="200"/>
+<line x1="-180" y1="0" x2="-200" y2="0"/>
+<line x1="180" y1="0" x2="200" y2="0"/>
+</g>
+<g fill="#00d4ff" opacity="0.8">
+<circle cx="100" cy="0" r="3"/>
+<circle cx="-100" cy="0" r="3"/>
+<circle cx="0" cy="-100" r="3"/>
+<circle cx="0" cy="100" r="3"/>
+</g>
+<g fill="#ec4899" opacity="0.9">
+<circle cx="70" cy="-70" r="4"/>
+<circle cx="-70" cy="70" r="4"/>
+</g>
+<g fill="#7c3aed" opacity="0.9">
+<circle cx="-70" cy="-70" r="3"/>
+<circle cx="70" cy="70" r="3"/>
+</g>
+<g transform="translate(-180 -180)">
+<rect x="-15" y="-15" width="30" height="30" stroke="#00d4ff" stroke-width="1" fill="none" opacity="0.6" transform="rotate(45)"/>
+</g>
+<g transform="translate(180 180)">
+<rect x="-15" y="-15" width="30" height="30" stroke="#ec4899" stroke-width="1" fill="none" opacity="0.6" transform="rotate(45)"/>
+</g>
+<circle cx="0" cy="0" r="6" fill="#00d4ff"/>
+<circle cx="0" cy="0" r="12" stroke="#00d4ff" stroke-width="1" fill="none" opacity="0.5"/>
+</g>
+</svg>

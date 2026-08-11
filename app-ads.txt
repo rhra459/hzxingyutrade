@@ -1,0 +1,49 @@
+# App-ads.txt file for HZXingyuTrade mobile applications
+# This file authorizes digital advertising sellers for our apps
+# Format: <domain>, <publisher ID>, <relationship>, <certification authority ID>
+# Last updated: January 15, 2026
+
+# Google AdMob
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Meta Audience Network
+facebook.com, 000000000000000, DIRECT, c3e20eee3f780d68
+
+# Unity Ads
+unityads.unity3d.com, 0000000, DIRECT, 96e98c6b40b60d28
+
+# AppLovin
+applovin.com, 000000000000000, DIRECT, a58a6e8bcdbb6679
+
+# ironSource (now Unity)
+ironsrc.com, 000000000000000, DIRECT, 96e98c6b40b60d28
+
+# Vungle
+vungle.com, 000000000000000, DIRECT, 3a816a13b3e22dfc
+
+# Chartboost
+chartboost.com, 000000000000000, DIRECT, 96bb937b5aafc3f9
+
+# Tapjoy
+tapjoy.com, 000000000000000, DIRECT, 68b06a4a8c0ac74f
+
+# Pangle (by ByteDance)
+pangle.io, 000000000000000, DIRECT, 7e6f5d2a3b1c8e9f
+
+# InMobi
+inmobi.com, 000000000000000, DIRECT, 6e1e6f5d2a3b1c8e
+
+# Amazon Publisher Services
+aps.amazon.com, 0000000, DIRECT, 6e1e6f5d2a3b1c8e
+
+# Yahoo (Verizon Media)
+yahoo.com, 0000000, DIRECT, 6e1e6f5d2a3b1c8e
+
+# Criteo
+criteo.com, 0000000, DIRECT, 6e1e6f5d2a3b1c8e
+
+# Smaato
+smaato.com, 0000000, DIRECT, 6e1e6f5d2a3b1c8e
+
+# Digital Turbine (AdColony)
+adcolony.com, 0000000, DIRECT, 6e1e6f5d2a3b1c8e
